@@ -6,7 +6,7 @@
     <parent>
         <groupId>com.vulinh</groupId>
         <artifactId>spring-base-parent</artifactId>
-        <version>2.0.5</version>
+        <version>2.0.6</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -31,7 +31,8 @@
 
         <!-- CVE fixes -->
 
-        <tomcat.version>11.0.29</tomcat.version>
+        <!-- https://mvnrepository.com/artifact/tools.jackson/jackson-bom -->
+        <jackson-bom.version>3.1.10</jackson-bom.version>
     </properties>
 
     <dependencies>

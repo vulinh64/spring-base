@@ -46,4 +46,11 @@ class TitleCaseUtilsTest {
 
     assertNull(actual);
   }
+
+  @Test
+  void testLeadingAndTrailingWhitespace() {
+    var actual = TitleCaseUtils.toTitleCase("  a tale of two cities \t");
+
+    assertEquals("A Tale of Two Cities", actual);
+  }
 }

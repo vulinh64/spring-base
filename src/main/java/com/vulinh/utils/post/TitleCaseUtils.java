@@ -5,7 +5,7 @@ import module java.base;
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;
 import org.apache.commons.lang3.StringUtils;
-import org.springframework.lang.Nullable;
+import org.jspecify.annotations.Nullable;
 
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class TitleCaseUtils {
@@ -17,14 +17,13 @@ public class TitleCaseUtils {
 
   static final Set<Character> SPLITTERS = Set.of(';', ':', '.');
 
-  @Nullable
-  public static String toTitleCase(@Nullable String input) {
+  public static @Nullable String toTitleCase(@Nullable String input) {
     if (StringUtils.isBlank(input)) {
       return input;
     }
 
     // Respect already upper case words
-    var words = input.split("\\s+");
+    var words = input.strip().split("\\s+");
 
     var joiner = new StringJoiner(StringUtils.SPACE);
 
