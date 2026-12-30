@@ -35,7 +35,7 @@ The commons artifact is published as a GitHub release and must be installed into
 
 ### Step 2 — Initialize PostgreSQL and RabbitMQ containers
 
-Only needed when running this service **standalone**. In normal operation the auth server is responsible for provisioning the shared schema (for itself, for this project, and for other downstream services), so this step is usually already done by the time you start `spring-base`.
+Only needed when running this service **standalone**. To run it alongside the other services, use the same script in [spring-base-auth](https://github.com/vulinh64/spring-base-auth) instead: it creates the databases for all three services.
 
 - **Windows:** run [`initialize-postgres-rabbitmq.cmd`](./initialize-postgres-rabbitmq.cmd)
 
